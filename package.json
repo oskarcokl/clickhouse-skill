@@ -1,0 +1,33 @@
+{
+  "name": "clickhouse-skill",
+  "version": "0.1.0",
+  "description": "Agent skill for querying ClickHouse databases with accumulated domain knowledge",
+  "type": "module",
+  "main": "src/index.ts",
+  "scripts": {
+    "build": "bun build ./src/index.ts --compile --outfile clickhouse-skill",
+    "dev": "bun run src/index.ts",
+    "start": "./clickhouse-skill"
+  },
+  "keywords": [
+    "clickhouse",
+    "agent",
+    "skill",
+    "analytics",
+    "sql"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "commander": "^12.1.0",
+    "keytar": "^7.9.0",
+    "read": "^1.0.7"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "bun-types": "latest"
+  },
+  "engines": {
+    "bun": ">=1.0.0"
+  }
+}
